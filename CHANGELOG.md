@@ -4,6 +4,22 @@ All notable changes to this project will be documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
+<<<<<<< HEAD
+## [2.1.0-hotfix1] - 2026-10-09
+
+### New Features
+
+- **Fix `MOVE` from group items to `PIC N` items** (#910)
+  - In older versions, moving a group item to a `PIC N` item converted the half-width characters in the group item (including half-width spaces) into full-width characters.
+  - A group item is now moved to a `PIC N` item byte by byte, without any conversion, like other group moves. If the source is shorter than the receiving item, the remaining bytes are filled with half-width spaces. `JUSTIFIED RIGHT` is supported.
+=======
+## [Unreleased]
+
+### New Features
+
+- **Multi-threading support.** Generated programs and `libcobj` can now run COBOL programs from several threads of one JVM, such as the request threads of a Tomcat or Spring Boot server. See [doc/multithreading.md](./doc/multithreading.md) for details. Programs compiled by an earlier version of `cobj` must be recompiled to run with this `libcobj.jar`.
+>>>>>>> 14bc5b6 (Support running generated programs from multiple threads)
+
 ## [2.1.0-hotfix1] - 2026-10-09
 
 ### New Features
