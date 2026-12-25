@@ -6851,16 +6851,17 @@ void codegen(struct cb_program *prog, const int nested, char **program_id_list,
   }
 
   joutput_line("import java.io.UnsupportedEncodingException;");
+  joutput_line("import java.util.Optional;");
+  joutput("\n");
   joutput_line("import jp.osscons.opensourcecobol.libcobj.*;");
+  joutput_line("import jp.osscons.opensourcecobol.libcobj.call.*;");
   joutput_line("import jp.osscons.opensourcecobol.libcobj.common.*;");
   joutput_line("import jp.osscons.opensourcecobol.libcobj.data.*;");
   joutput_line("import jp.osscons.opensourcecobol.libcobj.exceptions.*;");
-  joutput_line("import jp.osscons.opensourcecobol.libcobj.termio.*;");
-  joutput_line("import jp.osscons.opensourcecobol.libcobj.call.*;");
   joutput_line("import jp.osscons.opensourcecobol.libcobj.file.*;");
-  joutput_line("import jp.osscons.opensourcecobol.libcobj.ui.*;");
   joutput_line("import jp.osscons.opensourcecobol.libcobj.sql.*;");
-  joutput_line("import java.util.Optional;");
+  joutput_line("import jp.osscons.opensourcecobol.libcobj.termio.*;");
+  joutput_line("import jp.osscons.opensourcecobol.libcobj.ui.*;");
   joutput("\n");
 
   /*if (!cb_flag_no_cobol_comment) {
